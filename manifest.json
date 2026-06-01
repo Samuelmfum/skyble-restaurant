@@ -1,0 +1,18 @@
+{
+  "name": "Skyble Restaurant",
+  "short_name": "Skyble",
+  "description": "Order from Skyble Restaurant",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0a0e28",
+  "theme_color": "#0a0e28",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
